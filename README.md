@@ -2,6 +2,8 @@
 
 Historias y dashboards interactivos publicados en **[Tableau Public](https://public.tableau.com/app/profile/marisol2856/vizzes)**, hechos con **datos abiertos de Argentina** (Ministerio de Educación, SInCA). Combinan mapas, filtros, campos calculados, uniones de bases y textos de interpretación en cada punto de la historia.
 
+> **English summary:** Interactive Tableau Public stories built with Argentine open data: school–student engagement during the 2020 COVID-19 lockdown (national survey merged with Aprender 2019 at school level), access to ICTs across generations (national cultural consumption survey, 2017), and regional rental prices (2013–2016). Maps, calculated fields, data blending, filters and story points.
+
 ---
 
 ## 1. Vinculación de los estudiantes con las escuelas durante el ASPO 2020
@@ -66,6 +68,11 @@ Ejercicios para mostrar recursos específicos: niveles de detalle y agregación,
 ## Técnicas de Tableau utilizadas
 
 Historias (*story points*) · mapas coropléticos · uniones de fuentes de datos · campos calculados · grupos y categorización de fechas · filtros interactivos · gráficos de dispersión, de doble eje, de barras apiladas y de torta · textos interpretativos en cada vista
+
+## Licencia
+
+[MIT](LICENSE).
+
 
 ---
 **Autora:** Marisol Anzelmo · [Perfil de GitHub](https://github.com/manzelmo26) · [LinkedIn](https://www.linkedin.com/in/marisol-anzelmo-369a9577)
