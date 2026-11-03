@@ -44,7 +44,9 @@ Historias y dashboards interactivos publicados en **[Tableau Public](https://pub
 
 ## 3. Precios de alquileres en Argentina (2013–2016)
 
-Historia de 2 puntos que analiza la **variación regional** de los alquileres en 2016 (precio promedio en USD por provincia y por m²) y su **evolución trimestral** entre 2013 y 2016, según cantidad de ambientes y tipo de propiedad.
+👉 **[Ver la historia interactiva](https://public.tableau.com/shared/ZM6YKS3Z4)** · 2 puntos de historia
+
+Analiza la **variación regional** de los alquileres en 2016 (precio promedio en USD por provincia y por m²) y su **evolución trimestral** entre 2013 y 2016, según cantidad de ambientes y tipo de propiedad.
 
 ![Variación regional de alquileres 2016](images/alquileres_variacion_regional_2016.png)
 
